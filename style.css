@@ -1,0 +1,107 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar */
+header {
+    background: #222;
+    color: #fff;
+    padding: 10px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.navbar input {
+    padding: 5px;
+}
+
+/* Banner */
+.main-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Top Story */
+.top-story {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 20px;
+}
+
+.story-img img {
+    max-width: 150px;
+    border-radius: 10px;
+}
+
+.story-text {
+    flex: 1;
+}
+
+.story-text button {
+    margin: 5px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+/* Gallery */
+.newsletter {
+    background: #f4f4f4;
+    padding: 20px;
+    text-align: center;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.gallery img {
+    border-radius: 10px;
+}
+
+/* Reviews */
+.reviews {
+    padding: 20px;
+}
+
+.reviews input {
+    padding: 5px;
+    margin-right: 5px;
+}
+
+.reviews button {
+    padding: 5px 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #222;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+}
