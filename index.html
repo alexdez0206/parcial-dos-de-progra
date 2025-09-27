@@ -2,82 +2,81 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Plataforma de Streaming</title>
+    <title>Streaming Moon</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <nav class="navbar">
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Películas</a></li>
-                <li><a href="#">Series</a></li>
-                <li><a href="#">Mi lista</a></li>
-                <li><a href="#">Sobre nosotros</a></li>
-            </ul>
-            <input type="text" id="search" placeholder="Buscar...">
-        </nav>
+        <h1>Streaming Moon</h1>
     </header>
-
-
-    <section class="main-banner">
-        <img src="https://via.placeholder.com/800x300" alt="Banner principal">
-    </section>
-
-
-    <section class="top-story">
-        <div class="story-img">
-            <img src="https://via.placeholder.com/150" alt="Imagen destacada">
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Peliculas</a>
+        <a href="#">Descargar gratis</a>
+        <a href="#">Clasificacion</a>
+        <a href="#">Sobre nosotros</a>
+        <div class="buscar-bar">
+            <input type="text" id="buscar" placeholder="Buscar...">
+            <button onclick="search()">🔍</button>
         </div>
-        <div class="story-text">
-            <h2 id="headline">Estreno del mes</h2>
-            <p id="description">
-                Aquí va la descripción del contenido destacado.  
-                Con JavaScript puedes cambiar este texto dinámicamente.
-            </p>
-            <button onclick="descargar()">Descargar</button>
-            <button onclick="comprar()">Comprar</button>
-        </div>
-          <div class="story-text">
-            <h2 id="headline">Estreno del mes</h2>
-            <p id="description">
-                Aquí va la descripción del contenido destacado.  
-                Con JavaScript puedes cambiar este texto dinámicamente.
-            </p>
-            <button onclick="descargar()">Download</button>
-            <button onclick="comprar()">Purchase</button>
-        </div>
-        <div class="story-social">
-            <iframe width="200" height="120" src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
-            <button onclick="compartir()">Share & Links</button>
-        </div>
-    </section>
+    </nav>
+    <img src="https://thumbs.dreamstime.com/b/concepto-de-streaming-tv-multimedia-vod-transmisi%C3%B3n-con-control-remoto-mano-379735356.jpg" class="main-image" alt="Main Image">
 
-    <!-- CONTENIDO ADICIONAL -->
-    <section class="newsletter">
-        <h3>Lo más visto este mes</h3>
-        <div class="gallery">
-            <img src="https://via.placeholder.com/120" alt="Peli 1">
-            <img src="https://via.placeholder.com/120" alt="Peli 2">
-            <img src="https://via.placeholder.com/120" alt="Peli 3">
-            <img src="https://via.placeholder.com/120" alt="Peli 4">
+    <div class="container">
+        <div class="left-section">
+            <div class="top-story">
+                <img src="https://media.istockphoto.com/id/2109291854/es/vector/concepto-creativo-moderno-para-la-transmisi%C3%B3n-de-video-y-el-reproductor-multimedia-en-l%C3%ADnea.jpg?s=612x612&w=0&k=20&c=erzhm5O_rlWz6rS4X-b2nSadtcyRxKmOX79VvuDn7PU=" alt="Story Image">
+                <div class="description">
+                    <h2>Sobre nosotros</h2>
+                    <p id="storyDesc">En nuestra plataforma de streaming creemos que el entretenimiento debe estar al alcance de todos, en cualquier momento y lugar. Somos un equipo apasionado por la tecnología y los medios digitales, comprometidos en ofrecer contenido de calidad con una experiencia rápida, segura y fácil de usar. Nuestro objetivo es conectar a las personas con lo que más les gusta, brindando un espacio innovador donde cada usuario pueda disfrutar, descubrir y compartir sus películas, series, música o transmisiones favoritas sin límites.
+</p>
+                   
+                </div>
+                <div style="clear:both;"></div>
+            </div>
+            <div class="newsletter">
+                <div class="newsletter-title">Peliculas del Momento</div>
+                <div class="newsletter-images">
+                    <div class="newsletter-image" onclick="showDownloadButton(this)"></div>
+                    <div class="newsletter-image" onclick="showDownloadButton(this)">
+                        <img src="https://www.ccparccentral.com/wp-content/uploads/2025/02/Estrenos-de-peliculas-2025.jpg" alt="Imagen 1" />
+                    </div>
+                    <div class="newsletter-image" onclick="showDownloadButton(this)">
+                        <img src="https://hips.hearstapps.com/hmg-prod/images/image002-67ea5b10dcb51.jpg?crop=1xw:1xh;center,top" alt="Imagen 2" />
+                    </div>
+                    <div class="newsletter-image" onclick="showDownloadButton(this)">
+                        <img src="https://www.ccparccentral.com/wp-content/uploads/2025/02/Peliculas-2025-703x1024.jpg" alt="Imagen 3" />
+                    </div>
+                    <div class="newsletter-image" onclick="showDownloadButton(this)">
+                        <img src="https://hips.hearstapps.com/hmg-prod/images/padre-no-hay-mas-que-uno-5-6834757b47459.jpg?crop=1xw:1xh;center,top" alt="Imagen 4" />
+                    </div>
+            <div class="user-reviews">
+                <strong>Reseñas.</strong>
+                <div id="reviews"></div>
+                <input type="text" id="reviewInput" placeholder="Escribe tu reseña">
+                <button onclick="addReview()">Agregar</button>
+            </div>
         </div>
-    </section>
-
-    <!-- REVIEWS -->
-    <section class="reviews">
-        <h3>Reseñas de usuarios</h3>
-        <ul id="review-list"></ul>
-        <input type="text" id="review-input" placeholder="Escribe tu reseña">
-        <button onclick="agregarReview()">Agregar Reseña</button>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>&copy; 2025 Plataforma de Streaming - Proyecto de práctica</p>
-    </footer>
-
-    <script src="script.js"></script>
+        <div class="right-section">
+            <div class="social">
+                <div class="social-title">Social</div>
+                <div class="social-video">Video informativo
+                 |
+                </div>
+                <span class="share-links" onclick="share()"></span>
+            </div>
+            <div class="navigate">
+                <div class="navigate-title">Navegar mas.</div>
+                <p>Investiga acerca de futuras entregas.</p>
+                <ul>
+                    <a href="lista"><li>Avengers:Doomsday</li></a>
+                    <a href="lista"><li>Spiderman:Brand New Day</li></a>
+                    <a href="lista"><li>Avengers:Secret Wars</li></a>
+                    <a href="lista"><li>Angry Birds 3</li></a>
+                </ul>
+            </div>
+        </div>
+    </div>
 </body>
+<script src="script.js"></script>
 </html>
