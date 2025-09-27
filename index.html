@@ -39,4 +39,45 @@
             <button onclick="descargar()">Descargar</button>
             <button onclick="comprar()">Comprar</button>
         </div>
-        
+          <div class="story-text">
+            <h2 id="headline">Estreno del mes</h2>
+            <p id="description">
+                Aquí va la descripción del contenido destacado.  
+                Con JavaScript puedes cambiar este texto dinámicamente.
+            </p>
+            <button onclick="descargar()">Download</button>
+            <button onclick="comprar()">Purchase</button>
+        </div>
+        <div class="story-social">
+            <iframe width="200" height="120" src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+            <button onclick="compartir()">Share & Links</button>
+        </div>
+    </section>
+
+    <!-- CONTENIDO ADICIONAL -->
+    <section class="newsletter">
+        <h3>Lo más visto este mes</h3>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/120" alt="Peli 1">
+            <img src="https://via.placeholder.com/120" alt="Peli 2">
+            <img src="https://via.placeholder.com/120" alt="Peli 3">
+            <img src="https://via.placeholder.com/120" alt="Peli 4">
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews">
+        <h3>Reseñas de usuarios</h3>
+        <ul id="review-list"></ul>
+        <input type="text" id="review-input" placeholder="Escribe tu reseña">
+        <button onclick="agregarReview()">Agregar Reseña</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Plataforma de Streaming - Proyecto de práctica</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
